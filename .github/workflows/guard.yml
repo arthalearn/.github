@@ -1,0 +1,14 @@
+name: guard
+on:
+  push:
+  pull_request:
+  schedule: [{ cron: "30 3 * * *" }] # daily, 09:00 IST
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: scripts/guard.sh
+        env: { GH_TOKEN: "${{ github.token }}" }

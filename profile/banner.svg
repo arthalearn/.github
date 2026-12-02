@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">ArthaLearn</title>
+  <desc id="d">Understand before you trade. Learn money and the stock market in English, Hindi, Assamese and Urdu.</desc>
+  <rect width="1280" height="320" fill="#0B0C0D"/>
+  <g fill="none" stroke="#24483A" stroke-width="1.5">
+    <path d="M0 250 C 200 210, 330 280, 520 230 S 860 150, 1040 200 S 1220 240, 1280 210"/>
+    <path d="M0 275 C 220 240, 350 300, 540 258 S 880 182, 1060 228 S 1230 266, 1280 240"/>
+    <path d="M0 300 C 240 270, 370 320, 560 286 S 900 214, 1080 256 S 1240 292, 1280 270"/>
+  </g>
+  <path d="M640 210 L700 178 L760 194 L820 140 L880 156 L940 104" fill="none" stroke="#5EEBB0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="940" cy="104" r="7" fill="#5EEBB0"/>
+  <text x="80" y="140" fill="#F4F3EE" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700">ArthaLearn</text>
+  <text x="80" y="192" fill="#5EEBB0" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="600">Understand before you trade.</text>
+  <text x="80" y="236" fill="#A8ABA6" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="20">English · हिन्दी · অসমীয়া · اردو</text>
+</svg>
