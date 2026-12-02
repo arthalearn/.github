@@ -1,0 +1,26 @@
+name: Release checklist
+description: One issue per release, from cut to live
+title: "Release vX.Y.Z"
+labels: [release]
+body:
+  - type: input
+    id: version
+    attributes: { label: Version, placeholder: vX.Y.Z }
+    validations: { required: true }
+  - type: textarea
+    id: scope
+    attributes: { label: What ships, description: "PRs, milestone, migrations, flags." }
+    validations: { required: true }
+  - type: checkboxes
+    id: steps
+    attributes:
+      label: Steps
+      options:
+        - label: Release branch cut from the last tag; PRs merged into it
+        - label: Milestone items Done; leftovers moved on
+        - label: Full test suite green at the head
+        - label: Migrations rehearsed, including rollback
+        - label: CHANGELOG updated; tag pushed; GitHub Release drafted
+        - label: Backup confirmed and rollback points recorded before deploy
+        - label: Deployed with the owner's go; smoke checks green
+        - label: Release branch merged back to main; milestone closed
